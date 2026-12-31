@@ -1,0 +1,19 @@
+{
+ "item.anytools.sword": "Sword",
+ "item.anytools.sword.of": "Sword (%s)",
+ "item.anytools.pickaxe": "Pickaxe",
+ "item.anytools.pickaxe.of": "Pickaxe (%s)",
+ "item.anytools.axe": "Axe",
+ "item.anytools.axe.of": "Axe (%s)",
+ "item.anytools.shovel": "Shovel",
+ "item.anytools.shovel.of": "Shovel (%s)",
+ "item.anytools.hoe": "Hoe",
+ "item.anytools.hoe.of": "Hoe (%s)",
+ "item.anytools.dagger": "Dagger",
+ "item.anytools.dagger.of": "Dagger (%s)",
+ "item.anytools.hammer": "Hammer",
+ "item.anytools.hammer.of": "Hammer (%s)",
+ "item.anytools.spear": "Spear",
+ "item.anytools.spear.of": "Spear (%s)",
+ "anytools.speed": "Mining speed: %s"
+}

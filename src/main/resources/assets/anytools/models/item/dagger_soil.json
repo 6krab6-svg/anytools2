@@ -1,0 +1,1 @@
+{"parent": "minecraft:item/handheld", "textures": {"layer0": "anytools:item/dagger_handle", "layer1": "anytools:item/dagger_soil", "layer2": "anytools:item/dagger_accent"}}

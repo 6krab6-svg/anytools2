@@ -1,0 +1,1 @@
+{"parent": "minecraft:item/handheld", "textures": {"layer0": "anytools:item/hammer_handle", "layer1": "anytools:item/hammer_glass", "layer2": "anytools:item/hammer_accent"}}

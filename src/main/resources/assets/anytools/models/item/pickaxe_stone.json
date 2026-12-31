@@ -1,0 +1,1 @@
+{"parent": "minecraft:item/handheld", "textures": {"layer0": "anytools:item/pickaxe_handle", "layer1": "anytools:item/pickaxe_stone", "layer2": "anytools:item/pickaxe_accent"}}

@@ -1,0 +1,1 @@
+{"parent": "minecraft:item/handheld", "textures": {"layer0": "anytools:item/shovel_handle", "layer1": "anytools:item/shovel_magic", "layer2": "anytools:item/shovel_accent"}}

@@ -1,0 +1,1 @@
+{"parent": "minecraft:item/handheld", "textures": {"layer0": "anytools:item/spear_handle", "layer1": "anytools:item/spear_glass", "layer2": "anytools:item/spear_accent"}}

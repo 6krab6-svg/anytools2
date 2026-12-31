@@ -1,0 +1,1 @@
+{"parent": "minecraft:item/handheld", "textures": {"layer0": "anytools:item/hoe_handle", "layer1": "anytools:item/hoe_wood", "layer2": "anytools:item/hoe_accent"}}

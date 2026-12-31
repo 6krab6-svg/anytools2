@@ -1,0 +1,19 @@
+{
+ "item.anytools.sword": "Меч",
+ "item.anytools.sword.of": "Меч (%s)",
+ "item.anytools.pickaxe": "Кирка",
+ "item.anytools.pickaxe.of": "Кирка (%s)",
+ "item.anytools.axe": "Топор",
+ "item.anytools.axe.of": "Топор (%s)",
+ "item.anytools.shovel": "Лопата",
+ "item.anytools.shovel.of": "Лопата (%s)",
+ "item.anytools.hoe": "Мотыга",
+ "item.anytools.hoe.of": "Мотыга (%s)",
+ "item.anytools.dagger": "Кинжал",
+ "item.anytools.dagger.of": "Кинжал (%s)",
+ "item.anytools.hammer": "Молот",
+ "item.anytools.hammer.of": "Молот (%s)",
+ "item.anytools.spear": "Копьё",
+ "item.anytools.spear.of": "Копьё (%s)",
+ "anytools.speed": "Скорость копания: %s"
+}
